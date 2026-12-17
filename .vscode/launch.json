@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Lost & Found System (GUI)",
+            "request": "launch",
+            "mainClass": "com.lostfound.Main",
+            "projectName": "oops-pbl",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j-8.3.0.jar"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Run Integration Test Suite (TestRunner)",
+            "request": "launch",
+            "mainClass": "com.lostfound.TestRunner",
+            "projectName": "oops-pbl",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j-8.3.0.jar"
+            ],
+            "vmArgs": "-ea"
+        }
+    ]
+}
+
